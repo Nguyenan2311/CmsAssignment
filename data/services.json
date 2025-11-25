@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "services": "Web Development",
+    "content": "Professional website development with modern technologies"
+  },
+  {
+    "id": 2,
+    "services": "Mobile Apps",
+    "content": "Cross-platform mobile application development"
+  },
+  {
+    "id": 3,
+    "services": "UI/UX Design",
+    "content": "Beautiful and user-friendly interface design"
+  }
+]

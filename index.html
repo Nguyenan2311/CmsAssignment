@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegat - Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <h1 class="logo">Elegat</h1>
+            <div class="header-actions">
+                <button class="btn-header" id="clearDataBtn" title="Reset to default JSON data">
+                    <i class="fas fa-sync-alt"></i> Reset Data
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Landing Page Preview Section -->
+    <section class="preview-section">
+        <div class="container">
+            <div class="preview-toggle">
+                <button class="btn-toggle" id="previewToggle">
+                    <i class="fas fa-eye"></i> Show/Hide Landing Page Preview
+                </button>
+            </div>
+            
+            <div class="preview-content" id="previewContent">
+                <!-- Services Preview -->
+                <div class="services-preview">
+                    <h2 class="section-title">Our Services</h2>
+                    <div class="services-grid" id="servicesPreview">
+                        <!-- Services cards will be rendered here -->
+                    </div>
+                </div>
+
+                <!-- Testimonials Carousel Preview -->
+                <div class="testimonials-preview">
+                    <h2 class="section-title">Client Testimonials</h2>
+                    <div class="carousel-wrapper">
+                        <button class="carousel-btn prev" id="carouselPrev" title="Previous testimonial">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-container" id="testimonialsCarousel">
+                            <!-- Testimonials will be rendered here -->
+                        </div>
+                        <button class="carousel-btn next" id="carouselNext" title="Next testimonial">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="carousel-indicators" id="carouselIndicators"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Container -->
+    <div class="dashboard-container">
+        <div class="container">
+            <h2 class="dashboard-title">Dashboard - CMS Management</h2>
+
+            <!-- Services Section -->
+            <div class="dashboard-section">
+                <div class="dashboard-grid">
+                    <!-- Left Column - Form -->
+                    <div class="dashboard-left">
+                        <form id="serviceForm" class="dashboard-form">
+                            <input type="hidden" id="serviceId">
+                            
+                            <div class="form-group">
+                                <label for="serviceFirstName">Services</label>
+                                <input type="text" id="serviceFirstName" placeholder="Enter services" required>
+                                <small>We'll never share your email with anyone else.</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="serviceContent">Content</label>
+                                <textarea id="serviceContent" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-submit">Submit</button>
+                        </form>
+                    </div>
+
+                    <!-- Right Column - Table -->
+                    <div class="dashboard-right">
+                        <h3 class="table-title">Services List</h3>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Services</th>
+                                    <th>Content</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="servicesTableBody">
+                                <!-- Data will be loaded here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Section -->
+            <div class="dashboard-section">
+                <div class="dashboard-grid">
+                    <!-- Left Column - Form -->
+                    <div class="dashboard-left">
+                        <form id="testimonialForm" class="dashboard-form">
+                            <input type="hidden" id="testimonialId">
+                            
+                            <div class="form-group">
+                                <label for="testimonialUsername">Username</label>
+                                <input type="text" id="testimonialUsername" placeholder="Enter services" required>
+                                <small>We'll never share your email with anyone else.</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="testimonialJob">Job description</label>
+                                <input type="text" id="testimonialJob" placeholder="Enter services" required>
+                                <small>We'll never share your email with anyone else.</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="testimonialContent">Content</label>
+                                <textarea id="testimonialContent" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-submit">Submit</button>
+                        </form>
+                    </div>
+
+                    <!-- Right Column - Table -->
+                    <div class="dashboard-right">
+                        <h3 class="table-title">Testimonials List</h3>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Username</th>
+                                    <th>Job Description</th>
+                                    <th>Content</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="testimonialsTableBody">
+                                <!-- Data will be loaded here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Modules -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
